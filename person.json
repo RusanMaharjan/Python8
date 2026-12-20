@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Ram",
+        "age": 20,
+        "qualification": "High School",
+        "address": "Lalitpur"
+    },
+    {
+        "name": "Shyam",
+        "age": 30,
+        "qualification": "Bachelors",
+        "address": "Kathmandu"
+    },
+    {
+        "name": "Bob",
+        "age": 25,
+        "qualification": "High School",
+        "address": "Bhaktapur"
+    },
+    {
+        "name": "Bob",
+        "age": 25,
+        "qualification": "High School",
+        "address": "Bhaktapur"
+    }
+]
